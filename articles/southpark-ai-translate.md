@@ -3,7 +3,7 @@ title: "South Park 公式サイトの字幕を Gemini / DeepL で日本語化す
 emoji: "🛠️"
 type: "tech"
 topics: ["chrome-extension", "gemini", "deepl", "javascript", "字幕"]
-published: true
+published: false
 ---
 
 ## はじめに
@@ -64,4 +64,4 @@ GPLv3
 ## リポジトリ・配布物
 
 - リポジトリ: https://github.com/cocoa3j21/southpark-gemini-translate-mod
-- Releases: https://github.com/cocoa3j21/southpark-gemini-translate-mod/releases/tag/v2.2.4
+- Releases: https://github.com/cocoa3j21/southpark-gemini-translate-mod/releases/latest
