@@ -65,3 +65,7 @@ GPLv3
 
 - リポジトリ: https://github.com/cocoa3j21/southpark-gemini-translate-mod
 - Releases: https://github.com/cocoa3j21/southpark-gemini-translate-mod/releases/latest
+
+## Buy Me a Coffee
+
+使ってよければ、[Buy Me a Coffee](https://buymeacoffee.com/cocoa3j21) から支援いただけます。
