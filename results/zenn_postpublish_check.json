@@ -1,6 +1,6 @@
 {
   "title": "zenn postpublish check",
-  "target": "D:\\Workspace\\zenn-publisher\\articles\\philosophy-engine-addendum.md",
+  "target": "articles/philosophy-engine-addendum.md",
   "checked_at_utc": "2026-11-26T13:41:00.325623+00:00",
   "summary": {
     "total": 13,
