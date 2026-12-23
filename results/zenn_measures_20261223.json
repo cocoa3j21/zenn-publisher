@@ -1,0 +1,151 @@
+{
+  "username": "cocoa3j21",
+  "measured_at_utc": "2026-12-23T00:01:45.147150+00:00",
+  "source": "https://zenn.dev/api/articles?username=cocoa3j21",
+  "article_count": 11,
+  "totals": {
+    "liked_count": 6,
+    "bookmarked_count": 0,
+    "comments_count": 0
+  },
+  "paid_articles": [],
+  "not_measured": [
+    "views（表示数）",
+    "売上",
+    "フォロワー数"
+  ],
+  "articles": [
+    {
+      "slug": "e612809f1ed613",
+      "title": "Pythonのゼロ除算エラーを「ブラックホール情報パラドックス」で解決する",
+      "path": "/cocoa3j21/articles/e612809f1ed613",
+      "published_at": "2026-05-06T04:03:16.744+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 2588,
+      "liked_count": 3,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "73b0e51ce43de0",
+      "title": "【物理学終了】全宇宙回転ジェネレーション仮説：AIにダークマターを計算させてみた",
+      "path": "/cocoa3j21/articles/73b0e51ce43de0",
+      "published_at": "2026-05-08T00:55:15.204+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 6340,
+      "liked_count": 1,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "b72a764450e23a",
+      "title": "【Python】不可解な「逆円周率ノイズ」を、局所解からAIを救うアテにする",
+      "path": "/cocoa3j21/articles/b72a764450e23a",
+      "published_at": "2026-05-11T18:49:20.883+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 2726,
+      "liked_count": 1,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "0b6f764cb304d7",
+      "title": "神の存在証明をAIに分解させたら、先にAIの配線ミスが見つかった",
+      "path": "/cocoa3j21/articles/0b6f764cb304d7",
+      "published_at": "2026-10-21T15:40:53.885+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 4789,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "40d0f05d16b40f",
+      "title": "QuantumZero v2：ブラックホールでは解けないが、監査ログなら残る",
+      "path": "/cocoa3j21/articles/40d0f05d16b40f",
+      "published_at": "2026-11-20T08:17:33.435+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 4964,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "2fc28f602b0a6c",
+      "title": "【Python】閉じた玩具宇宙で、重力だけ・時間の矢・循環を「示唆」として眺める",
+      "path": "/cocoa3j21/articles/2fc28f602b0a6c",
+      "published_at": "2026-11-25T17:45:46.722+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 4736,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "c04f92631055ed",
+      "title": "【Python】回転に近い 2D 谷で、逆πノイズを「示唆」として比べる",
+      "path": "/cocoa3j21/articles/c04f92631055ed",
+      "published_at": "2026-11-25T19:07:54.785+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 3393,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "4ccf56fab61bd5",
+      "title": "【Python】内部を伏せて境界だけ保存する玩具で、復元に必要な観測時間を「示唆」として測った",
+      "path": "/cocoa3j21/articles/4ccf56fab61bd5",
+      "published_at": "2026-11-26T22:38:06.622+09:00",
+      "article_type": "idea",
+      "price": null,
+      "body_letters_count": 4222,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "southpark-ai-translate",
+      "title": "South Park 公式サイトの字幕を Gemini / DeepL で日本語化する Chrome 拡張",
+      "path": "/cocoa3j21/articles/southpark-ai-translate",
+      "published_at": "2026-11-30T14:20:09.696+09:00",
+      "article_type": "tech",
+      "price": null,
+      "body_letters_count": 1345,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "philosophy-engine-addendum",
+      "title": "哲学エンジン：Spinoza『エチカ』の依存関係を検証する",
+      "path": "/cocoa3j21/articles/philosophy-engine-addendum",
+      "published_at": "2026-12-02T10:49:05.619+09:00",
+      "article_type": "tech",
+      "price": null,
+      "body_letters_count": 3205,
+      "liked_count": 1,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    },
+    {
+      "slug": "aliexpress-sale-calendar",
+      "title": "AIに丸投げしたら「作成完了」と嘘をつかれた話：アリエクセールカレンダー",
+      "path": "/cocoa3j21/articles/aliexpress-sale-calendar",
+      "published_at": "2026-12-03T23:32:49.643+09:00",
+      "article_type": "tech",
+      "price": null,
+      "body_letters_count": 3646,
+      "liked_count": 0,
+      "bookmarked_count": 0,
+      "comments_count": 0
+    }
+  ]
+}
