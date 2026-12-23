@@ -1,7 +1,7 @@
 {
   "title": "zenn prepublish privacy check",
-  "target": "D:\\workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
-  "checked_at_utc": "2026-12-23T05:07:01.884835+00:00",
+  "target": "D:\\Workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
+  "checked_at_utc": "2026-12-23T06:23:24.296590+00:00",
   "summary": {
     "total": 20,
     "ok": 18,
@@ -115,13 +115,13 @@
       "category": "数値・引用",
       "item": "数値の出典",
       "status": "OK",
-      "note": "数値: 336 件（出典表記はドラフト側に委譲）"
+      "note": "数値: 362 件（出典表記はドラフト側に委譲）"
     },
     {
       "category": "数値・引用",
       "item": "図表との整合",
       "status": "OK",
-      "note": "画像参照: 1 件 / 表: 33 件"
+      "note": "画像参照: 1 件 / 表: 37 件"
     },
     {
       "category": "数値・引用",
