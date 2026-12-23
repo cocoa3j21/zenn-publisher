@@ -1,11 +1,11 @@
 {
   "title": "zenn prepublish final check",
-  "target": "D:\\workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
-  "checked_at_utc": "2026-12-23T02:45:22.393966+00:00",
+  "target": "D:\\Workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
+  "checked_at_utc": "2026-12-23T04:01:19.123409+00:00",
   "summary": {
     "total": 13,
-    "ok": 10,
-    "fail": 2,
+    "ok": 12,
+    "fail": 0,
     "warn": 1
   },
   "checks": [
@@ -60,14 +60,14 @@
     {
       "category": "画像参照",
       "item": "画像ファイルが存在し、Markdown参照パスと一致すること",
-      "status": "FAIL",
-      "note": "画像参照なし"
+      "status": "OK",
+      "note": "images/zero-division-eight-answers-top.png: 存在"
     },
     {
       "category": "画像参照",
       "item": "トップ画像の存在",
-      "status": "FAIL",
-      "note": "zero-division-eight-answers-top.png: なし"
+      "status": "OK",
+      "note": "zero-division-eight-answers-top.png: 存在"
     },
     {
       "category": "リンク・構成",
