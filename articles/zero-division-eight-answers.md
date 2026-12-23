@@ -3,7 +3,7 @@ title: "【Python】ゼロ除算エラーを「数学の 8 体系」ぜんぶに
 emoji: "🧮"
 type: "idea"
 topics: ["python", "数学", "ネタ"]
-published: false
+published: true
 ---
 
 こんにちは。プログラミング初心者の暇人（年金生活者）です。
