@@ -1,7 +1,7 @@
 {
   "title": "zenn prepublish final check",
   "target": "D:\\Workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
-  "checked_at_utc": "2026-12-23T06:23:19.888010+00:00",
+  "checked_at_utc": "2026-12-23T06:29:25.981009+00:00",
   "summary": {
     "total": 13,
     "ok": 12,
@@ -61,7 +61,7 @@
       "category": "画像参照",
       "item": "画像ファイルが存在し、Markdown参照パスと一致すること",
       "status": "OK",
-      "note": "images/zero-division-eight-answers-top.png: 存在"
+      "note": "https://raw.githubusercontent.com/cocoa3j21/algebra-of-zero/main/images/zero-division-eight-answers-top.png: 外部URL"
     },
     {
       "category": "画像参照",
@@ -79,7 +79,7 @@
       "category": "リンク・構成",
       "item": "URLの形式",
       "status": "OK",
-      "note": "URL数: 5 / 形式不正: 0"
+      "note": "URL数: 6 / 形式不正: 0"
     },
     {
       "category": "トーン・示唆表現",
