@@ -1,5 +1,5 @@
 Zenn 記事 公開前最終確認 サマリ
-チェック日時(UTC): 2026-12-23T06:23:19.888010+00:00
+チェック日時(UTC): 2026-12-23T06:29:25.981009+00:00
 対象: zero-division-eight-answers.md
 合計: 13 件 / OK: 12 / FAIL: 0 / WARN: 1
 
@@ -11,10 +11,10 @@ Zenn 記事 公開前最終確認 サマリ
 [OK] [文章構成] 草案向け注記がないか: 検出: 
 [OK] [公開状態] published が false であること（公開はユーザーがZenn側で手動実施する）: published: false
 [OK] [Buy Me a Coffee導線] 導線が1回だけあること: 導線リンク: 1 件
-[OK] [画像参照] 画像ファイルが存在し、Markdown参照パスと一致すること: images/zero-division-eight-answers-top.png: 存在
+[OK] [画像参照] 画像ファイルが存在し、Markdown参照パスと一致すること: https://raw.githubusercontent.com/cocoa3j21/algebra-of-zero/main/images/zero-division-eight-answers-top.png: 外部URL
 [OK] [画像参照] トップ画像の存在: zero-division-eight-answers-top.png: 存在
 [OK] [リンク・構成] プレースホルダの残存: 検出: なし
-[OK] [リンク・構成] URLの形式: URL数: 5 / 形式不正: 0
+[OK] [リンク・構成] URLの形式: URL数: 6 / 形式不正: 0
 [WARN] [トーン・示唆表現] 示唆表現の存在: 検出: なし
 
 判定: すべて合格

@@ -1,7 +1,7 @@
 {
   "title": "zenn prepublish privacy check",
   "target": "D:\\Workspace\\zenn-publisher\\articles\\zero-division-eight-answers.md",
-  "checked_at_utc": "2026-12-23T06:23:24.296590+00:00",
+  "checked_at_utc": "2026-12-23T06:29:28.227045+00:00",
   "summary": {
     "total": 20,
     "ok": 18,
@@ -103,7 +103,7 @@
       "category": "リンク・導線",
       "item": "URLの形式",
       "status": "OK",
-      "note": "URL数: 5 / 形式不正: 0"
+      "note": "URL数: 6 / 形式不正: 0"
     },
     {
       "category": "リンク・導線",
@@ -115,7 +115,7 @@
       "category": "数値・引用",
       "item": "数値の出典",
       "status": "OK",
-      "note": "数値: 362 件（出典表記はドラフト側に委譲）"
+      "note": "数値: 364 件（出典表記はドラフト側に委譲）"
     },
     {
       "category": "数値・引用",
