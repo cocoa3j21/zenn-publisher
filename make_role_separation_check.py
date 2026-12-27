@@ -125,7 +125,7 @@ def main():
         f"メール={len(emails)} 電話={len(phones)} 秘密={len(secret_pat.findall(art))}")
 
     # ---- 3. 内部情報 ----
-    local_paths = re.findall(r"[A-Z]:/[^\s`)]*", art)
+    local_paths = re.findall(r"(?<![A-Za-z0-9])[A-Za-z]:[\\/][^\s`)]+", art)
     internal_terms = ["Workspace", "Labs/", "results/", "草案", "手動", "投稿前に"]
     found_internal = [t for t in internal_terms if t in art]
     add("内部情報", "ローカルパス・内部運用語の非混入",

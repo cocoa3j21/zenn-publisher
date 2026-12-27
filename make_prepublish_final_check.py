@@ -42,7 +42,7 @@ def write_outputs():
     json_path = os.path.join(RESULTS, "zenn_prepublish_final_check.json")
     report = {
         "title": "zenn prepublish final check",
-        "target": TARGET,
+        "target": os.path.relpath(TARGET, ROOT).replace(os.sep, "/"),
         "checked_at_utc": now,
         "summary": {"total": total, "ok": ok, "fail": fail, "warn": warn},
         "checks": CHECKS,
@@ -100,7 +100,7 @@ def main():
         f"検出: {len(secrets)} 件")
 
     # ---- 2. 内部情報 ----
-    local_paths = re.findall(r"[A-Z]:/[^\s`]*", content)
+    local_paths = re.findall(r"(?<![A-Za-z0-9])[A-Za-z]:[\\/][^\s`]+", content)
     add("内部情報", "ローカルパス（D:/ T:/ など）",
         "OK" if not local_paths else "FAIL",
         f"検出: {', '.join(local_paths)}")

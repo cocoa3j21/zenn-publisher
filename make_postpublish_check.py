@@ -42,7 +42,7 @@ def write_outputs():
     json_path = os.path.join(RESULTS, "zenn_postpublish_check.json")
     report = {
         "title": "zenn postpublish check",
-        "target": TARGET,
+        "target": os.path.relpath(TARGET, ROOT).replace(os.sep, "/"),
         "checked_at_utc": now,
         "summary": {"total": total, "ok": ok, "fail": fail, "warn": warn},
         "checks": CHECKS,
